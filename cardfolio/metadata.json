@@ -1,0 +1,6 @@
+{
+  "name": "Cardfolio",
+  "description": "Turn YouTube English transcripts into interactive flashcards and Gemini-powered study summaries based on your answers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
